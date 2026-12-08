@@ -1,0 +1,455 @@
+{
+  "item_segmentation": {
+    "K": 10,
+    "inertia": 11513.3,
+    "elbow_sweep": {
+      "2": 28009.4,
+      "3": 25803.2,
+      "4": 24051.7,
+      "5": 21663.1,
+      "6": 19700.1,
+      "7": 17797.9,
+      "8": 15652.3,
+      "9": 13749.3,
+      "10": 11546.6,
+      "11": 9581.8,
+      "12": 7772.3,
+      "13": 7416.5,
+      "14": 5468.6,
+      "15": 3439.8
+    },
+    "clusters": [
+      {
+        "cluster": 0,
+        "size": 347,
+        "top_genres": [
+          {
+            "genre": "Comedy",
+            "share": 0.853
+          },
+          {
+            "genre": "Horror",
+            "share": 0.147
+          },
+          {
+            "genre": "Animation",
+            "share": 0.0
+          }
+        ],
+        "avg_rating": 3.32,
+        "avg_year": 2006.2
+      },
+      {
+        "cluster": 1,
+        "size": 12,
+        "top_genres": [
+          {
+            "genre": "Documentary",
+            "share": 1.0
+          },
+          {
+            "genre": "Action",
+            "share": 0.0
+          },
+          {
+            "genre": "Animation",
+            "share": 0.0
+          }
+        ],
+        "avg_rating": 3.77,
+        "avg_year": 2005.2
+      },
+      {
+        "cluster": 2,
+        "size": 444,
+        "top_genres": [
+          {
+            "genre": "Drama",
+            "share": 0.633
+          },
+          {
+            "genre": "Mystery",
+            "share": 0.133
+          },
+          {
+            "genre": "Animation",
+            "share": 0.126
+          }
+        ],
+        "avg_rating": 3.59,
+        "avg_year": 2006.4
+      },
+      {
+        "cluster": 3,
+        "size": 130,
+        "top_genres": [
+          {
+            "genre": "Romance",
+            "share": 1.0
+          },
+          {
+            "genre": "Action",
+            "share": 0.0
+          },
+          {
+            "genre": "Animation",
+            "share": 0.0
+          }
+        ],
+        "avg_rating": 3.38,
+        "avg_year": 2005.3
+      },
+      {
+        "cluster": 4,
+        "size": 211,
+        "top_genres": [
+          {
+            "genre": "Thriller",
+            "share": 1.0
+          },
+          {
+            "genre": "Action",
+            "share": 0.0
+          },
+          {
+            "genre": "Animation",
+            "share": 0.0
+          }
+        ],
+        "avg_rating": 3.42,
+        "avg_year": 2006.2
+      },
+      {
+        "cluster": 5,
+        "size": 124,
+        "top_genres": [
+          {
+            "genre": "Crime",
+            "share": 1.0
+          },
+          {
+            "genre": "Action",
+            "share": 0.0
+          },
+          {
+            "genre": "Animation",
+            "share": 0.0
+          }
+        ],
+        "avg_rating": 3.51,
+        "avg_year": 2006.4
+      },
+      {
+        "cluster": 6,
+        "size": 234,
+        "top_genres": [
+          {
+            "genre": "Action",
+            "share": 1.0
+          },
+          {
+            "genre": "Adventure",
+            "share": 0.0
+          },
+          {
+            "genre": "Animation",
+            "share": 0.0
+          }
+        ],
+        "avg_rating": 3.33,
+        "avg_year": 2007.4
+      },
+      {
+        "cluster": 7,
+        "size": 166,
+        "top_genres": [
+          {
+            "genre": "Adventure",
+            "share": 1.0
+          },
+          {
+            "genre": "Action",
+            "share": 0.0
+          },
+          {
+            "genre": "Animation",
+            "share": 0.0
+          }
+        ],
+        "avg_rating": 3.41,
+        "avg_year": 2007.7
+      },
+      {
+        "cluster": 8,
+        "size": 127,
+        "top_genres": [
+          {
+            "genre": "Sci-Fi",
+            "share": 1.0
+          },
+          {
+            "genre": "Action",
+            "share": 0.0
+          },
+          {
+            "genre": "Animation",
+            "share": 0.0
+          }
+        ],
+        "avg_rating": 3.41,
+        "avg_year": 2008.3
+      },
+      {
+        "cluster": 9,
+        "size": 88,
+        "top_genres": [
+          {
+            "genre": "Fantasy",
+            "share": 1.0
+          },
+          {
+            "genre": "Action",
+            "share": 0.0
+          },
+          {
+            "genre": "Animation",
+            "share": 0.0
+          }
+        ],
+        "avg_rating": 3.32,
+        "avg_year": 2006.5
+      }
+    ]
+  },
+  "user_segmentation": {
+    "K": 6,
+    "inertia": 323.0,
+    "input": "443 x 16 user factor vectors from collaborative filtering",
+    "genre_mapping_coverage": 0.1457,
+    "segments": [
+      {
+        "segment": 0,
+        "n_users": 46,
+        "avg_ratings_per_user": 59.2,
+        "top_genres_partial_coverage": [
+          "Drama",
+          "Comedy",
+          "Adventure"
+        ],
+        "top_movies": [
+          {
+            "title": "Lincoln (2012)",
+            "avg_rating": 4.83,
+            "n_ratings": 3
+          },
+          {
+            "title": "Shaun of the Dead (2004)",
+            "avg_rating": 4.67,
+            "n_ratings": 3
+          },
+          {
+            "title": "Spotlight (2015)",
+            "avg_rating": 4.67,
+            "n_ratings": 3
+          },
+          {
+            "title": "Megamind (2010)",
+            "avg_rating": 4.62,
+            "n_ratings": 4
+          },
+          {
+            "title": "Zombieland (2009)",
+            "avg_rating": 4.62,
+            "n_ratings": 4
+          }
+        ]
+      },
+      {
+        "segment": 1,
+        "n_users": 85,
+        "avg_ratings_per_user": 124.3,
+        "top_genres_partial_coverage": [
+          "Drama",
+          "Comedy",
+          "Thriller"
+        ],
+        "top_movies": [
+          {
+            "title": "You Can Count on Me (2000)",
+            "avg_rating": 5.0,
+            "n_ratings": 3
+          },
+          {
+            "title": "Dancer in the Dark (2000)",
+            "avg_rating": 4.67,
+            "n_ratings": 6
+          },
+          {
+            "title": "No Man's Land (2001)",
+            "avg_rating": 4.67,
+            "n_ratings": 3
+          },
+          {
+            "title": "Prisoners (2013)",
+            "avg_rating": 4.67,
+            "n_ratings": 3
+          },
+          {
+            "title": "Amores Perros (Love's a Bitch) (2000)",
+            "avg_rating": 4.61,
+            "n_ratings": 9
+          }
+        ]
+      },
+      {
+        "segment": 2,
+        "n_users": 56,
+        "avg_ratings_per_user": 70.9,
+        "top_genres_partial_coverage": [
+          "Drama",
+          "Adventure",
+          "Action"
+        ],
+        "top_movies": [
+          {
+            "title": "Three Billboards Outside Ebbing, Missouri (2017)",
+            "avg_rating": 4.88,
+            "n_ratings": 4
+          },
+          {
+            "title": "Whale Rider (2002)",
+            "avg_rating": 4.83,
+            "n_ratings": 3
+          },
+          {
+            "title": "Lord of the Rings: The Fellowship of the Ring, The (2001)",
+            "avg_rating": 4.78,
+            "n_ratings": 36
+          },
+          {
+            "title": "Lord of the Rings: The Two Towers, The (2002)",
+            "avg_rating": 4.67,
+            "n_ratings": 36
+          },
+          {
+            "title": "About a Boy (2002)",
+            "avg_rating": 4.67,
+            "n_ratings": 3
+          }
+        ]
+      },
+      {
+        "segment": 3,
+        "n_users": 81,
+        "avg_ratings_per_user": 68.7,
+        "top_genres_partial_coverage": [
+          "Action",
+          "Comedy",
+          "Drama"
+        ],
+        "top_movies": [
+          {
+            "title": "Day of the Doctor, The (2013)",
+            "avg_rating": 5.0,
+            "n_ratings": 3
+          },
+          {
+            "title": "Captain America: The Winter Soldier (2014)",
+            "avg_rating": 5.0,
+            "n_ratings": 4
+          },
+          {
+            "title": "Equilibrium (2002)",
+            "avg_rating": 4.88,
+            "n_ratings": 4
+          },
+          {
+            "title": "Avengers: Age of Ultron (2015)",
+            "avg_rating": 4.75,
+            "n_ratings": 4
+          },
+          {
+            "title": "Logan (2017)",
+            "avg_rating": 4.75,
+            "n_ratings": 4
+          }
+        ]
+      },
+      {
+        "segment": 4,
+        "n_users": 105,
+        "avg_ratings_per_user": 98.3,
+        "top_genres_partial_coverage": [
+          "Drama",
+          "Comedy",
+          "Action"
+        ],
+        "top_movies": [
+          {
+            "title": "Across the Universe (2007)",
+            "avg_rating": 5.0,
+            "n_ratings": 3
+          },
+          {
+            "title": "Sherlock: The Abominable Bride (2016)",
+            "avg_rating": 4.75,
+            "n_ratings": 4
+          },
+          {
+            "title": "Voices from the List (2004)",
+            "avg_rating": 4.67,
+            "n_ratings": 3
+          },
+          {
+            "title": "Brotherhood of the Wolf (Pacte des loups, Le) (2001)",
+            "avg_rating": 4.67,
+            "n_ratings": 3
+          },
+          {
+            "title": "Girl Who Leapt Through Time, The (Toki o kakeru shôjo) (2006)",
+            "avg_rating": 4.67,
+            "n_ratings": 3
+          }
+        ]
+      },
+      {
+        "segment": 5,
+        "n_users": 70,
+        "avg_ratings_per_user": 87.3,
+        "top_genres_partial_coverage": [
+          "Drama",
+          "Comedy",
+          "Adventure"
+        ],
+        "top_movies": [
+          {
+            "title": "Memories of Murder (Salinui chueok) (2003)",
+            "avg_rating": 4.83,
+            "n_ratings": 3
+          },
+          {
+            "title": "In the Mood For Love (Fa yeung nin wa) (2000)",
+            "avg_rating": 4.75,
+            "n_ratings": 4
+          },
+          {
+            "title": "Fall, The (2006)",
+            "avg_rating": 4.67,
+            "n_ratings": 3
+          },
+          {
+            "title": "Ex Machina (2015)",
+            "avg_rating": 4.67,
+            "n_ratings": 3
+          },
+          {
+            "title": "Hurt Locker, The (2008)",
+            "avg_rating": 4.62,
+            "n_ratings": 4
+          }
+        ]
+      }
+    ]
+  },
+  "runtime_sec": 2.0
+}

@@ -1,0 +1,283 @@
+{
+  "model": "content_based_two_tower_pytorch",
+  "tower": "Linear(14,256)-ReLU-Linear(256,128)-ReLU-Linear(128,32), L2-norm, dot",
+  "epochs": 30,
+  "batch_size": 1024,
+  "lr": 0.005,
+  "n_samples": 58187,
+  "n_train": 52369,
+  "n_val": 5818,
+  "train_rmse": 0.8215,
+  "val_rmse": 0.833,
+  "runtime_sec": 19.0,
+  "demo_existing_users": [
+    {
+      "user_id": 249,
+      "n_rated": 402,
+      "top10": [
+        {
+          "movie_id": 45501,
+          "pred_rating": 4.02,
+          "title": "Break-Up, The (2006)",
+          "genres": "Comedy|Drama|Romance"
+        },
+        {
+          "movie_id": 45668,
+          "pred_rating": 4.02,
+          "title": "Lake House, The (2006)",
+          "genres": "Drama|Fantasy|Romance"
+        },
+        {
+          "movie_id": 45720,
+          "pred_rating": 4.02,
+          "title": "Devil Wears Prada, The (2006)",
+          "genres": "Comedy|Drama"
+        },
+        {
+          "movie_id": 45880,
+          "pred_rating": 4.02,
+          "title": "Marie Antoinette (2006)",
+          "genres": "Drama|Romance"
+        },
+        {
+          "movie_id": 46335,
+          "pred_rating": 4.02,
+          "title": "Fast and the Furious: Tokyo Drift, The (Fast and the Furious 3, The) (2006)",
+          "genres": "Action|Crime|Drama|Thriller"
+        },
+        {
+          "movie_id": 34437,
+          "pred_rating": 4.02,
+          "title": "Broken Flowers (2005)",
+          "genres": "Comedy|Drama"
+        },
+        {
+          "movie_id": 36517,
+          "pred_rating": 4.02,
+          "title": "Constant Gardener, The (2005)",
+          "genres": "Drama|Thriller"
+        },
+        {
+          "movie_id": 37727,
+          "pred_rating": 4.02,
+          "title": "Flightplan (2005)",
+          "genres": "Action|Drama|Thriller"
+        },
+        {
+          "movie_id": 37733,
+          "pred_rating": 4.02,
+          "title": "History of Violence, A (2005)",
+          "genres": "Action|Crime|Drama|Thriller"
+        },
+        {
+          "movie_id": 37741,
+          "pred_rating": 4.02,
+          "title": "Capote (2005)",
+          "genres": "Crime|Drama"
+        }
+      ]
+    },
+    {
+      "user_id": 298,
+      "n_rated": 372,
+      "top10": [
+        {
+          "movie_id": 166461,
+          "pred_rating": 2.5,
+          "title": "Moana (2016)",
+          "genres": "Adventure|Animation|Children|Comedy|Fantasy"
+        },
+        {
+          "movie_id": 177765,
+          "pred_rating": 2.5,
+          "title": "Coco (2017)",
+          "genres": "Adventure|Animation|Children"
+        },
+        {
+          "movie_id": 152081,
+          "pred_rating": 2.5,
+          "title": "Zootopia (2016)",
+          "genres": "Action|Adventure|Animation|Children|Comedy"
+        },
+        {
+          "movie_id": 157296,
+          "pred_rating": 2.5,
+          "title": "Finding Dory (2016)",
+          "genres": "Adventure|Animation|Comedy"
+        },
+        {
+          "movie_id": 45517,
+          "pred_rating": 2.5,
+          "title": "Cars (2006)",
+          "genres": "Animation|Children|Comedy"
+        },
+        {
+          "movie_id": 52287,
+          "pred_rating": 2.5,
+          "title": "Meet the Robinsons (2007)",
+          "genres": "Action|Adventure|Animation|Children|Comedy|Sci-Fi"
+        },
+        {
+          "movie_id": 45431,
+          "pred_rating": 2.5,
+          "title": "Over the Hedge (2006)",
+          "genres": "Adventure|Animation|Children|Comedy"
+        },
+        {
+          "movie_id": 44022,
+          "pred_rating": 2.5,
+          "title": "Ice Age 2: The Meltdown (2006)",
+          "genres": "Adventure|Animation|Children|Comedy"
+        },
+        {
+          "movie_id": 37830,
+          "pred_rating": 2.5,
+          "title": "Final Fantasy VII: Advent Children (2004)",
+          "genres": "Action|Adventure|Animation|Fantasy|Sci-Fi"
+        },
+        {
+          "movie_id": 33615,
+          "pred_rating": 2.5,
+          "title": "Madagascar (2005)",
+          "genres": "Adventure|Animation|Children|Comedy"
+        }
+      ]
+    },
+    {
+      "user_id": 68,
+      "n_rated": 371,
+      "top10": [
+        {
+          "movie_id": 166461,
+          "pred_rating": 3.63,
+          "title": "Moana (2016)",
+          "genres": "Adventure|Animation|Children|Comedy|Fantasy"
+        },
+        {
+          "movie_id": 33836,
+          "pred_rating": 3.63,
+          "title": "Bewitched (2005)",
+          "genres": "Comedy|Fantasy|Romance"
+        },
+        {
+          "movie_id": 31658,
+          "pred_rating": 3.63,
+          "title": "Howl's Moving Castle (Hauru no ugoku shiro) (2004)",
+          "genres": "Adventure|Animation|Fantasy|Romance"
+        },
+        {
+          "movie_id": 43928,
+          "pred_rating": 3.63,
+          "title": "Ultraviolet (2006)",
+          "genres": "Action|Fantasy|Sci-Fi|Thriller"
+        },
+        {
+          "movie_id": 37830,
+          "pred_rating": 3.63,
+          "title": "Final Fantasy VII: Advent Children (2004)",
+          "genres": "Action|Adventure|Animation|Fantasy|Sci-Fi"
+        },
+        {
+          "movie_id": 134853,
+          "pred_rating": 3.63,
+          "title": "Inside Out (2015)",
+          "genres": "Adventure|Animation|Children|Comedy|Drama|Fantasy"
+        },
+        {
+          "movie_id": 6541,
+          "pred_rating": 3.63,
+          "title": "League of Extraordinary Gentlemen, The (a.k.a. LXG) (2003)",
+          "genres": "Action|Fantasy|Sci-Fi"
+        },
+        {
+          "movie_id": 6593,
+          "pred_rating": 3.63,
+          "title": "Freaky Friday (2003)",
+          "genres": "Children|Comedy|Fantasy"
+        },
+        {
+          "movie_id": 69951,
+          "pred_rating": 3.63,
+          "title": "Imaginarium of Doctor Parnassus, The (2009)",
+          "genres": "Drama|Fantasy"
+        },
+        {
+          "movie_id": 65261,
+          "pred_rating": 3.63,
+          "title": "Ponyo (Gake no ue no Ponyo) (2008)",
+          "genres": "Adventure|Animation|Children|Fantasy"
+        }
+      ]
+    }
+  ],
+  "demo_cold_start": {
+    "seed_ratings": {
+      "2571": 5.0,
+      "2959": 5.0,
+      "1200": 4.5,
+      "1210": 4.0
+    },
+    "top10": [
+      {
+        "movie_id": 143355,
+        "pred_rating": 1.94,
+        "title": "Wonder Woman (2017)",
+        "genres": "Action|Adventure|Fantasy"
+      },
+      {
+        "movie_id": 166461,
+        "pred_rating": 1.94,
+        "title": "Moana (2016)",
+        "genres": "Adventure|Animation|Children|Comedy|Fantasy"
+      },
+      {
+        "movie_id": 166528,
+        "pred_rating": 1.94,
+        "title": "Rogue One: A Star Wars Story (2016)",
+        "genres": "Action|Adventure|Fantasy|Sci-Fi"
+      },
+      {
+        "movie_id": 137857,
+        "pred_rating": 1.94,
+        "title": "The Jungle Book (2016)",
+        "genres": "Adventure|Drama|Fantasy"
+      },
+      {
+        "movie_id": 43928,
+        "pred_rating": 1.94,
+        "title": "Ultraviolet (2006)",
+        "genres": "Action|Fantasy|Sci-Fi|Thriller"
+      },
+      {
+        "movie_id": 42738,
+        "pred_rating": 1.94,
+        "title": "Underworld: Evolution (2006)",
+        "genres": "Action|Fantasy|Horror"
+      },
+      {
+        "movie_id": 136864,
+        "pred_rating": 1.94,
+        "title": "Batman v Superman: Dawn of Justice (2016)",
+        "genres": "Action|Adventure|Fantasy|Sci-Fi"
+      },
+      {
+        "movie_id": 135143,
+        "pred_rating": 1.94,
+        "title": "Fantastic Beasts and Where to Find Them (2016)",
+        "genres": "Fantasy"
+      },
+      {
+        "movie_id": 4446,
+        "pred_rating": 1.94,
+        "title": "Final Fantasy: The Spirits Within (2001)",
+        "genres": "Adventure|Animation|Fantasy|Sci-Fi"
+      },
+      {
+        "movie_id": 4366,
+        "pred_rating": 1.94,
+        "title": "Atlantis: The Lost Empire (2001)",
+        "genres": "Adventure|Animation|Children|Fantasy"
+      }
+    ]
+  }
+}
