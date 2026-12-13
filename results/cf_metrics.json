@@ -1,0 +1,104 @@
+{
+  "model": "collaborative_filtering_matrix_factorization",
+  "num_features": 16,
+  "lr": 0.05,
+  "iters": 600,
+  "lambda_sweep": [
+    {
+      "lambda": 1.0,
+      "val_rmse": 1.0493
+    },
+    {
+      "lambda": 2.0,
+      "val_rmse": 0.9931
+    },
+    {
+      "lambda": 5.0,
+      "val_rmse": 0.9082
+    },
+    {
+      "lambda": 10.0,
+      "val_rmse": 0.8733
+    },
+    {
+      "lambda": 15.0,
+      "val_rmse": 0.8776
+    },
+    {
+      "lambda": 20.0,
+      "val_rmse": 0.8812
+    }
+  ],
+  "best_lambda": 10.0,
+  "n_movies": 4778,
+  "n_users": 443,
+  "n_train_ratings": 31431,
+  "n_test_ratings": 7822,
+  "train_rmse": 0.6038,
+  "test_rmse": 0.8647,
+  "precision@10": 0.0217,
+  "recall@10": 0.019,
+  "popularity_baseline": {
+    "test_rmse": 0.9801,
+    "precision@10": 0.0024,
+    "recall@10": 0.0013
+  },
+  "users_evaluated_ranking": 368,
+  "relevant_threshold": 4.0,
+  "min_candidate_train_ratings": 5,
+  "runtime_sec": 170.3,
+  "demo_user_index": 299,
+  "demo_user_n_ratings": 1270,
+  "demo_top10_unrated": [
+    {
+      "rank": 1,
+      "pred_rating": 4.67,
+      "title": "Shutter Island (2010)"
+    },
+    {
+      "rank": 2,
+      "pred_rating": 4.62,
+      "title": "Day of the Doctor, The (2013)"
+    },
+    {
+      "rank": 3,
+      "pred_rating": 4.62,
+      "title": "The Raid: Redemption (2011)"
+    },
+    {
+      "rank": 4,
+      "pred_rating": 4.49,
+      "title": "Elite Squad: The Enemy Within (Tropa de Elite 2 - O Inimigo Agora É Outro) (2010)"
+    },
+    {
+      "rank": 5,
+      "pred_rating": 4.43,
+      "title": "Magdalene Sisters, The (2002)"
+    },
+    {
+      "rank": 6,
+      "pred_rating": 4.39,
+      "title": "Hunt, The (Jagten) (2012)"
+    },
+    {
+      "rank": 7,
+      "pred_rating": 4.35,
+      "title": "Spring, Summer, Fall, Winter... and Spring (Bom yeoreum gaeul gyeoul geurigo bom) (2003)"
+    },
+    {
+      "rank": 8,
+      "pred_rating": 4.33,
+      "title": "Borat: Cultural Learnings of America for Make Benefit Glorious Nation of Kazakhstan (2006)"
+    },
+    {
+      "rank": 9,
+      "pred_rating": 4.33,
+      "title": "Howl's Moving Castle (Hauru no ugoku shiro) (2004)"
+    },
+    {
+      "rank": 10,
+      "pred_rating": 4.32,
+      "title": "John Wick: Chapter Two (2017)"
+    }
+  ]
+}
